@@ -26,4 +26,16 @@ The application provides a one-point access for multiple smart lock device APIs.
   * notification toggle...
 
 ## Use cases
+### General
+![basic excalidraw](https://user-images.githubusercontent.com/34419844/185957974-c928f664-b614-4558-9f7e-ac90eadda071.png)
 
+The host must authenticate in the platform. Then he can manage his devices(/houses) and create a key for the host manually or he can link the AirBnB/Booking account. In the last case the system detects an upcoming reservation and send the key to the guests. In both of the cases, the host must select a device for which create the key. In order to add and manage supported devices the host can use the dedicated section.
+A guest must be able to receive the key and use it, without authentication. He must have the possibility to save the key and to use it to open and close the door.
+
+### Authentication
+![Untitled-2022-08-22-1725 excalidraw](https://user-images.githubusercontent.com/34419844/185960373-81614db8-cd89-445e-ab7c-878174ed3094.png)
+
+The application should be able to create a new administrator account through a sign up process, to login in with an existing account and to link an AirBnB/Booking account.
+
+### Devices management
+The application should be able to show the list of available 
