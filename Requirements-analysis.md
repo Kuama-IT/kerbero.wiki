@@ -17,10 +17,13 @@ The application provides a one-point access for multiple smart lock device APIs.
   * Nuki profile management ?
   * Nuki key retrieving
   * Nuki key management
-* Airbbn/Booking integration
+* AirBnB/Booking integration
   * profile connection
   * booking management
-  * send temporary (based on reservation)
+  * send temporary keys(based on reservation)
 * Android/iOS integration
   * widget
   * notification toggle...
+
+## Use cases
+
