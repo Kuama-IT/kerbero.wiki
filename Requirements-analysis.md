@@ -38,4 +38,14 @@ A guest must be able to receive the key and use it, without authentication. He m
 The application should be able to create a new administrator account through a sign up process, to login in with an existing account and to link an AirBnB/Booking account.
 
 ### Devices management
-The application should be able to show the list of available 
+![devices excalidraw](https://user-images.githubusercontent.com/34419844/185964084-bc852b1e-bd82-48d6-a104-b427379080f1.png)
+
+The application should be able to:
+* show the list of all the available devices
+* add a new device, with the related flow
+* remove a device
+* edit or update the information about a device
+* show statistics and information as:
+  * status
+  * active keys
+  * access history
