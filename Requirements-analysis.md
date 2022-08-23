@@ -32,12 +32,10 @@ The host must authenticate in the platform. Then he can manage his devices(/hous
 A guest must be able to receive the key and use it, without authentication. He must have the possibility to save the key and to use it to open and close the door.
 
 ### Authentication
-![auth excalidraw](https://user-images.githubusercontent.com/34419844/186105988-014ab47c-b329-4f7c-a3de-8194cb469233.png)
+![auth excalidraw-2](https://user-images.githubusercontent.com/34419844/186131557-be0a8f61-0a92-434e-9d0f-6d15d15a0471.png)
 
-The host must authenticate to the application. He can log in/sign up with classic flows. Once he is authenticated, he can access to all the application functionalities.
-
-Another authentication flow available for the host is the AirBnB/Booking account link. 
-
+The host must authenticate to the application. He can log in/sign up with classic flows. Moreover, the host can have the possibility to recover the password if forgot. Once he is authenticated, he can access to all the application functionalities. \
+Another authentication flow available for the host is the AirBnB/Booking account link. \
 Finally the host can logout, but he will not be able to access the main page (we must log in again).
 
 ### Devices management
