@@ -39,7 +39,7 @@ Another authentication flow available for the host is the AirBnB/Booking account
 Finally the host can logout, but he will not be able to access the main page (we must log in again).
 
 ### Devices management
-![devices excalidraw](https://user-images.githubusercontent.com/34419844/186108081-b7411045-d0a3-431a-aa68-5dd36ea0ea1f.png)
+![devices excalidraw](https://user-images.githubusercontent.com/34419844/186110799-2b781ec2-2124-46a0-9536-e0759484ed02.png)
 
 The host can access to a list of devices(/houses) linked with his account. From there, he can:
 * add a new device, with the related flow
