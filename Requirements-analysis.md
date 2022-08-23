@@ -48,3 +48,11 @@ The application should be able to:
   * status
   * active keys
   * access history
+
+### Keys management
+![key exalidraw](https://user-images.githubusercontent.com/34419844/186104784-c9b380f6-bcdd-4c3b-b3cc-cf5c8e1af6f7.png)
+
+The host can manage the key he created. Once he entered in the application he can see a list of key. He can also create a new key and start a "creation flow", which consists in: select a device, if it is not available or the connection can not be established the host can open the device status or retry, else the device is reachable and the key finally created. Then the host can set the duration, enter the email of the guests and finally he can share the key to the guests.
+In the list the host can select a key and perform actions. He can remove the key (revoke the permission to the guests); he can edit the key (modifying initial and expiring date); and finally he can open the details of the key.
+When a key expires, the host get notified and the key removed (not from the list, but the guests permissions will be revoked).
+If the host has linked the AirBnB/Booking account, he will be notified if there is an upcoming reservation. From the notification, or in the key list he can start the create key flow, but the validity and expiring date will be already selected based on the AirBnB/Booking reservation.
