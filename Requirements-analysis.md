@@ -41,10 +41,10 @@ Finally the host can logout, but he will not be able to access the main page (we
 ### Devices management
 ![devices excalidraw](https://user-images.githubusercontent.com/34419844/186108081-b7411045-d0a3-431a-aa68-5dd36ea0ea1f.png)
 
-The host can access to a list of devices(/houses) linked with his account. From there, he can 
+The host can access to a list of devices(/houses) linked with his account. From there, he can:
 * add a new device, with the related flow
 * remove a device
-* edit or update the information about a device
+* edit/update the information about a device
 * show statistics and information as:
   * status
   * active keys
