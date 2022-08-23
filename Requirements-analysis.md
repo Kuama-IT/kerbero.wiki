@@ -26,7 +26,7 @@ The application provides a one-point access for multiple smart lock device APIs.
 
 ## Use cases
 ### General
-![basic excalidraw](https://user-images.githubusercontent.com/34419844/185957974-c928f664-b614-4558-9f7e-ac90eadda071.png)
+![basic excalidraw](https://user-images.githubusercontent.com/34419844/186110205-678d4362-7b81-4840-af84-fefb73b94d1c.png)
 
 The host must authenticate in the platform. Then he can manage his devices(/houses) and create a key for the host manually or he can link the AirBnB/Booking account. In the last case the system detects an upcoming reservation and send the key to the guests. In both of the cases, the host must select a device for which create the key. In order to add and manage supported devices the host can use the dedicated section.
 A guest must be able to receive the key and use it, without authentication. He must have the possibility to save the key and to use it to open and close the door.
@@ -57,3 +57,10 @@ The host can manage the key he created. Once he entered in the application he ca
 In the list the host can select a key and perform actions. He can remove the key (revoke the permission to the guests); he can edit the key (modifying initial and expiring date); and finally he can open the details of the key.
 When a key expires, the host get notified and the key removed (not from the list, but the guests permissions will be revoked).
 If the host has linked the AirBnB/Booking account, he will be notified if there is an upcoming reservation. From the notification, or in the key list he can start the create key flow, but the validity and expiring date will be already selected based on the AirBnB/Booking reservation.
+### Settings
+![settings excalidraw](https://user-images.githubusercontent.com/34419844/186109057-c5114cf1-ed47-480d-808a-b872b4bc9990.png)
+
+From the settings the host has the possibility to: 
+* logout;
+* link the AirBnB/Booking account;
+* manage general application settings.
