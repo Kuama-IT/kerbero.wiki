@@ -17,3 +17,12 @@ Nuki provides 4 types of APIs:
 * **Bridge HTTP-API** offers simple endpoints to list all available Nuki Smart Locks, retrieve their current lock state and perform lock operations. When using the Nuki Software Bridge, all configuration is done inside the Nuki Bridge App instead of the Nuki App.
 * **Bluetooth API** contains the documentation for the protocols used to interact with the lock, can be useful to find encryption examples.
 * **Apps URL Scheme** offers simple methods to interact with the Nuki App on an iOS or Android smartphone in order to perform tasks like deeplinking to a specific Smart Lock or passing over invite codes.
+
+##### Web API
+The Web API is organized by a swagger. The commands follows this call syntax:
+`curl -X GET --header 'Accept: application/json' --header 'Authorization: Bearer API_token' 'https://api.nuki.io/ACTION'`
+ACTION describes the command to be sent (ex. smartlock/...), the API_token is coming from the authentication process.
+The web API authentication follows the OAuth2 philosophy. The user will be asked to insert his Nuki credential and the API returns the the token to use during the calls. \
+There are two ways to authenticate with OAuth2:
+* **Implicit** the token last for an hour
+* **Code Flow** the token last until the client will not change the password of the Nuki account.
