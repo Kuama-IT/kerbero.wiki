@@ -64,3 +64,9 @@ From the settings the host has the possibility to:
 * logout;
 * link the AirBnB/Booking account;
 * manage general application settings.
+
+### House rental service management
+![rental excalidraw](https://user-images.githubusercontent.com/34419844/186177197-59afc1bf-c3c5-4b3f-bf65-fc01156cb60b.png)
+
+The host can link his Kerbero account with a rental house service - RHS (ex. AirBnB, Booking...) -. The host selects a service from the list and can choose to link or unlink the account. In case of linking it starts the login procedure, specific for each of the services. \
+Once the host select a service he can also see the house list and select, for each of them, a device to link with. 
