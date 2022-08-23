@@ -51,7 +51,11 @@ The host can access to a list of devices(/houses) linked with his account. From 
   * access history.
 
 ### Keys management
-![key exalidraw](https://user-images.githubusercontent.com/34419844/186104784-c9b380f6-bcdd-4c3b-b3cc-cf5c8e1af6f7.png)
+![devices excalidraw-2](https://user-images.githubusercontent.com/34419844/186186916-08b23a90-1dd0-41e9-84e6-688839493f18.png)
+![keydetected excalidraw](https://user-images.githubusercontent.com/34419844/186186952-c1c3c547-2ffa-44e8-bc81-0ef10e96cf83.png)
+![archivedkey excalidraw](https://user-images.githubusercontent.com/34419844/186187014-2e9d0154-3a62-4456-b952-804aa4d66301.png)
+
+
 
 The host can manage the key he created. Once he entered in the application he can see a list of keys. He can also creates a new key and start a "creation flow", which consists in: first of all he must select a device, if it is not available or the connection can not be established the host can open the device status or retry; else the device is reachable and the key can be finally created. Then the host can set the duration, enter the email of the guests and finally he can share the key to the guests.
 In the list the host can select a key and perform actions. He can remove the key (revoke the permission to the guests); he can edit the key (modifying initial and expiring date); and finally he can open the details of the key.
