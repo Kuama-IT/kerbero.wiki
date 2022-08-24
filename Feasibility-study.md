@@ -25,5 +25,6 @@ ACTION describes the command to be sent (ex. smartlock/...), the API_token is co
 The web API authentication follows the OAuth2 philosophy. The user will be asked to insert his Nuki credential and the API returns the the token to use during the calls. \
 There are two ways to authenticate with OAuth2:
 * **Implicit** the token last for an hour
-* **Code Flow** the token last until the client will not change the password of the Nuki account.\
+* **Code Flow** the token last until the client will not change the password of the Nuki account.
+
 The host can access with the OAuth2 and then send invitation through the API.
