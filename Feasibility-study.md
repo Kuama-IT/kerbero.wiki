@@ -26,3 +26,4 @@ The web API authentication follows the OAuth2 philosophy. The user will be asked
 There are two ways to authenticate with OAuth2:
 * **Implicit** the token last for an hour
 * **Code Flow** the token last until the client will not change the password of the Nuki account.
+The host can access with the OAuth2 and then send invitation through the API.
