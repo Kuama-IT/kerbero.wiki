@@ -40,7 +40,7 @@ The mandatory steps are:
 [Discussion on pairing](https://developer.nuki.io/t/put-smartlock/8650/5)
 They're open to discuss to extend their APIs.
 
-# RSTR APIs
+# STRS APIs
 ## Booking APIs
 The APIs are accessible only with a Partner account (except for the demand API)
 
