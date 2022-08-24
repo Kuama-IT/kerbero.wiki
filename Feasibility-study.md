@@ -65,7 +65,7 @@ They're open to discuss to extend their APIs.
 ## Kisi API
 BAD: Must be activated the API token for each smartlock.
 
-# STRS APIs
+# STHRS APIs
 ## Booking APIs
 The APIs are accessible only with a Partner account (except for the demand API)
 
