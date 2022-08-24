@@ -10,14 +10,14 @@ The functions (discover until now) which are not available are:
 For those below you must used the vendor application.
 A list of vendors: 
 
-|                                  | Nuki | Kisi | Salto | Latch | Operto | Yale/August |
-|----------------------------------|:----:|:----:|:-----:|:-----:|:------:|:-----------:|
-| Host device pairing without app  |   x  |   x  |   x   |   ?   |    ?   |    x\**     |
-| Invitation acceptance without app|   x  |v\*** |   v   |   ?   |    ?   |     v       |
-| Smartlock API not required       |   v  |   x  |   v   |   ?   |    ?   |     v       |
-| Lock/Unlock without app          |   x  |   v  |   v   |   ?   |    ?   |     v       |
-| Ask for more integration         |   v  |   v  |   ?   |  v\*  |   v\*  |     ?       |
-| Already offers a STRT service    |   v  |   v  |   x   |   x   |    v   |     x       |
+|                                  | Nuki | Kisi | Salto | Latch | Operto | Yale/August |  Brivo |
+|----------------------------------|:----:|:----:|:-----:|:-----:|:------:|:-----------:|:------:|
+| Host device pairing without app  |   x  |   x  |   x   |   ?   |    ?   |    x\**     |    x   |
+| Invitation acceptance without app|   x  |v\*** |   v   |   ?   |    ?   |     v       |    v   |
+| Smartlock API not required       |   v  |   x  |   v   |   ?   |    ?   |     v       |    x   |
+| Lock/Unlock without app          |   x  |   v  |   v   |   ?   |    ?   |     v       |    v   |
+| Ask for more integration         |   v  |   v  |   ?   |  v\*  |   v\*  |     ?       |    ?   |
+| Already offers a STRT service    |   v  |   v  |   x   |   x   |    v   |     x       |    x   |
 
 \*(no access without) \
 \**(wi-fi only - need a code) \
