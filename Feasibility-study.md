@@ -31,9 +31,9 @@ The host can access with the OAuth2 and then send invitation through the API.
 ##### Pair a device
 In order to pair a device through the Web APIs, the user must use the Nuki Apps. 
 The mandatory steps are:
-*Setup device with Nuki App
-*Connect to a Nuki Web Account through the Nuki App
-*Activate API either through
+* Setup device with Nuki App
+* Connect to a Nuki Web Account through the Nuki App
+* Activate API either through
   * OAuth2 Flow (Log in with Nuki Web credentials and grant scope to the integrator) OR
   * Manually activate at [https://web.nuki.io/#/pages/web-api 10](https://web.nuki.io/#/pages/web-api) and create an API token for the account
 
