@@ -15,7 +15,7 @@ A list of vendors: \
 | Invitation acceptance without app|   x  |v\*** |   v   |   ?   |    ?   |     v       |
 | Smartlock API not required       |   v  |   x  |   v   |   ?   |    ?   |     v       |
 | Lock/Unlock without app          |   x  |   v  |   v   |   ?   |    ?   |     v       |
-| Ask for more integration         |   v  |   v  |   x   |  v\*  |   v\*  |     ?       |
+| Ask for more integration         |   v  |   v  |   ?   |  v\*  |   v\*  |     ?       |
 | Already offers a STRT service    |   v  |   v  |   x   |   x   |    v   |     x       |
 
 \*(no access without) \
