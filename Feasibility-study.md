@@ -7,6 +7,17 @@ The functions (discover until now) which are not available are:
 * device pairing;
 * bluetooth opening with invitation.
 For those below you must used the vendor application.
+A list of vendors: \
+
+|                       | Nuki | Kisi | Salto | Latch  | Operto |
+|-----------------------|:----:|:----:|:---:|:---:|:---:|
+| Host device pairing   |   x  |   x  |  x  |  ? |  ? |
+| Invitation acceptance |   x  |   x  |  v  | ?  | ?  |
+| Smartlock API not required |   v  |  x  |  v | ? | ? | 
+| Lock/Unlock without application |   x  |   v  |  v  |  ?  | ?  |
+| Ask for more integration | v | v | x | v\* | v\* |
+
+\*(no access without)
 ## Nuki
 Nuki is a smart door lock provider with open APIs. HW and SW are proprietary, but they offer to the community a way to interact with their products. The Nuki framework is divided in different module. The device is attached to the door lock and it manages the opening and the closing of the key. It communicate with the phone via Bluetooth with a mobile application as client. With a Bluetooth connection you can basically manage everything of the application. The application does not require an account login, if you are a guest. The authentication is application based with an "invitation system". The invited guest receives a 6-PIN from the administrator, then the application is enable to open and close the lock. 
 The remote communication is possible thanks to the bridge. Is a different module, which must be bought in addiction. The bridge connects the device to the WLAN and made him available from the internet. 
@@ -48,7 +59,7 @@ They're open to discuss to extend their APIs.
 
 
 ## Kisi API
-
+BAD: Must be activated the API token for each smartlock.
 
 # STRS APIs
 ## Booking APIs
