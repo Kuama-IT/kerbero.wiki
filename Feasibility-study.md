@@ -28,3 +28,9 @@ There are two ways to authenticate with OAuth2:
 * **Code Flow** the token last until the client will not change the password of the Nuki account.
 
 The host can access with the OAuth2 and then send invitation through the API.
+
+## Booking APIs
+The APIs are accessible only with a Partner account (except for the demand API)
+
+## AirBnB APIs
+The APIs are accessible only with a Partner account (except for the demand API)
