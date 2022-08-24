@@ -37,6 +37,9 @@ The mandatory steps are:
   * OAuth2 Flow (Log in with Nuki Web credentials and grant scope to the integrator) OR
   * Manually activate at [https://web.nuki.io/#/pages/web-api 10](https://web.nuki.io/#/pages/web-api) and create an API token for the account
 
+[Discussion on pairing](https://developer.nuki.io/t/put-smartlock/8650/5)
+They're open to discuss to extend their APIs.
+
 # RSTR APIs
 ## Booking APIs
 The APIs are accessible only with a Partner account (except for the demand API)
