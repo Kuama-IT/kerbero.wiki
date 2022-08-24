@@ -1,10 +1,12 @@
 ## Overview
 The application provides a one-point access for multiple smart lock device APIs. It is strongly oriented on check-in/check-out of guests for short rent houses and apartments. The system will be integrated with AirBnB, Booking... in order to provide to the host the possibility to give a temporary key, which expires at the end of the booking. Moreover, the application should be compliant with the most number of open APIs for smart locks. In order to do that, must be implemented an interface for developing plugins for each of the devices or providers.
-##Wording
-* Short Term House Rent Service (STRS): service as Airbnb or Booking.
+
+## Wording
+* Short Term House Rent Service (STHRS): a service like Airbnb or Booking.
 * Device: physical or logical element.
 * Key: authorization to a specific user (or white label user) to access the door.
-* House: logic entity coming from a STRS.
+* House: logic entity coming from a STHRS.
+
 ## Functionalities specification
 * Users management. (admin-user)
 * Devices management. It must be possible to add, remove and edit different devices.
@@ -21,7 +23,7 @@ The application provides a one-point access for multiple smart lock device APIs.
   * Nuki profile management ?
   * Nuki key retrieving
   * Nuki key management
-* AirBnB/Booking integration
+* STHRS integration
   * profile connection
   * booking management
   * send temporary keys(based on reservation)
@@ -33,7 +35,7 @@ The application provides a one-point access for multiple smart lock device APIs.
 ### General
 ![basic excalidraw](https://user-images.githubusercontent.com/34419844/186110205-678d4362-7b81-4840-af84-fefb73b94d1c.png)
 
-The host must authenticate in the platform. Then he can manage his devices(/houses) and create a key for the host manually or he can link the AirBnB/Booking account. In the last case the system detects an upcoming reservation and send the key to the guests. In both of the cases, the host must select a device for which create the key. In order to add and manage supported devices the host can use the dedicated section.
+The host must authenticate in the platform. Then he can manage his devices(/houses) and create a key for the host manually or he can link the STHRS account. In the last case the system detects an upcoming reservation and send the key to the guests. In both of the cases, the host must select a device for which create the key. In order to add and manage supported devices the host can use the dedicated section.
 A guest must be able to receive the key and use it, without authentication. He must have the possibility to save the key and to use it to open and close the door.
 
 ### Authentication
@@ -60,24 +62,22 @@ The host can access to a list of devices(/houses) linked with his account. From 
 ![keydetected excalidraw](https://user-images.githubusercontent.com/34419844/186186952-c1c3c547-2ffa-44e8-bc81-0ef10e96cf83.png)
 ![archivedkey excalidraw](https://user-images.githubusercontent.com/34419844/186187014-2e9d0154-3a62-4456-b952-804aa4d66301.png)
 
-
-
 The host can manage the key he created. Once he entered in the application he can see a list of keys. He can also creates a new key and start a "creation flow", which consists in: first of all he must select a device, if it is not available or the connection can not be established the host can open the device status or retry; else the device is reachable and the key can be finally created. Then the host can set the duration, enter the email of the guests and finally he can share the key to the guests.
 In the list the host can select a key and perform actions. He can remove the key (revoke the permission to the guests); he can edit the key (modifying initial and expiring date); and finally he can open the details of the key.
 When a key expires, the host get notified and the key removed (not from the list, but the guests permissions will be revoked).
-If the host has linked the AirBnB/Booking account, he will be notified if there is an upcoming reservation. From the notification, or in the key list he can start the create key flow, but the validity and expiring date will be already selected based on the AirBnB/Booking reservation.
+If the host has linked the AirBnB/Booking account, he will be notified if there is an upcoming reservation. From the notification, or in the key list he can start the create key flow, but the validity and expiring date will be already selected based on the STHRS reservation.
 ### Settings
 ![settings excalidraw](https://user-images.githubusercontent.com/34419844/186109057-c5114cf1-ed47-480d-808a-b872b4bc9990.png)
 
 From the settings the host has the possibility to: 
 * logout;
-* link the AirBnB/Booking account;
+* link a STHRS account;
 * manage general application settings.
 
 ### House rental service management
 ![rental excalidraw](https://user-images.githubusercontent.com/34419844/186177197-59afc1bf-c3c5-4b3f-bf65-fc01156cb60b.png)
 
-The host can link his Kerbero account with a rental house service - RHS (ex. AirBnB, Booking...) -. The host selects a service from the list and can choose to link or unlink the account. In case of linking it starts the login procedure, specific for each of the services. \
+The host can link his Kerbero account with a Short house rental service - STHRS (ex. AirBnB, Booking...) -. The host selects a service from the list and can choose to link or unlink the account. In case of linking it starts the login procedure, specific for each of the services. \
 Once the host select a service he can also see the house list and select, for each of them, a device to link with. 
 
 ## Flow diagrams
