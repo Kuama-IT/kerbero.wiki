@@ -74,3 +74,11 @@ From the settings the host has the possibility to:
 
 The host can link his Kerbero account with a rental house service - RHS (ex. AirBnB, Booking...) -. The host selects a service from the list and can choose to link or unlink the account. In case of linking it starts the login procedure, specific for each of the services. \
 Once the host select a service he can also see the house list and select, for each of them, a device to link with. 
+
+## Flow diagrams
+### Create key/guest usage
+![openflow excalidraw](https://user-images.githubusercontent.com/34419844/186365315-4cb86098-4a5c-47c3-b275-cec2b5b41516.png)
+
+### Add device
+![deviceflow excalidraw](https://user-images.githubusercontent.com/34419844/186370130-be5241b9-14fb-4c38-acae-fe83dd67aa61.png)
+
