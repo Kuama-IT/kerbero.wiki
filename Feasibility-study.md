@@ -5,9 +5,10 @@ The platform must provide an interface for the smart door lock APIs. For each de
 The following vendors propose an API only to access basic functions, like sending invitation ecc... . Advanced features can be used after a partnership with the vendor itself.
 The functions (discover until now) which are not available are:
 * device pairing;
-* bluetooth opening with invitation.
+* bluetooth opening with invitation. 
+
 For those below you must used the vendor application.
-A list of vendors: \
+A list of vendors: 
 
 |                                  | Nuki | Kisi | Salto | Latch | Operto | Yale/August |
 |----------------------------------|:----:|:----:|:-----:|:-----:|:------:|:-----------:|
