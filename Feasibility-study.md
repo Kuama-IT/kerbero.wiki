@@ -9,15 +9,19 @@ The functions (discover until now) which are not available are:
 For those below you must used the vendor application.
 A list of vendors: \
 
-|                       | Nuki | Kisi | Salto | Latch  | Operto |
-|-----------------------|:----:|:----:|:---:|:---:|:---:|
-| Host device pairing   |   x  |   x  |  x  |  ? |  ? |
-| Invitation acceptance |   x  |   x  |  v  | ?  | ?  |
-| Smartlock API not required |   v  |  x  |  v | ? | ? | 
-| Lock/Unlock without application |   x  |   v  |  v  |  ?  | ?  |
-| Ask for more integration | v | v | x | v\* | v\* |
+|                                  | Nuki | Kisi | Salto | Latch | Operto | Yale/August |
+|----------------------------------|:----:|:----:|:-----:|:-----:|:------:|:-----------:|
+| Host device pairing without app  |   x  |   x  |   x   |   ?   |    ?   |    x\**     |
+| Invitation acceptance without app|   x  |v\*** |   v   |   ?   |    ?   |     v       |
+| Smartlock API not required       |   v  |   x  |   v   |   ?   |    ?   |     v       |
+| Lock/Unlock without app          |   x  |   v  |   v   |   ?   |    ?   |     v       |
+| Ask for more integration         |   v  |   v  |   x   |  v\*  |   v\*  |     ?       |
+| Already offers a STRT service    |   v  |   v  |   x   |   x   |    v   |     x       |
 
-\*(no access without)
+\*(no access without) \
+\**(wi-fi only - need a code) \
+\***(white labelling)
+
 ## Nuki
 Nuki is a smart door lock provider with open APIs. HW and SW are proprietary, but they offer to the community a way to interact with their products. The Nuki framework is divided in different module. The device is attached to the door lock and it manages the opening and the closing of the key. It communicate with the phone via Bluetooth with a mobile application as client. With a Bluetooth connection you can basically manage everything of the application. The application does not require an account login, if you are a guest. The authentication is application based with an "invitation system". The invited guest receives a 6-PIN from the administrator, then the application is enable to open and close the lock. 
 The remote communication is possible thanks to the bridge. Is a different module, which must be bought in addiction. The bridge connects the device to the WLAN and made him available from the internet. 
