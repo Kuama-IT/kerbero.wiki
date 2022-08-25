@@ -41,12 +41,12 @@ A guest must be able to receive the key and use it, without authentication. He m
 ### Authentication
 ![auth excalidraw-2](https://user-images.githubusercontent.com/34419844/186131557-be0a8f61-0a92-434e-9d0f-6d15d15a0471.png)
 
-The host must authenticate into the application. He can log in/sign up with classic flows. Moreover, the host can have the possibility to recover the password if forgot. Once he is authenticated, he can access to all the application functionalities. \
-Another authentication flow available for the host is the AirBnB/Booking account link. \
+The host must authenticate into the application. He can log in/sign up with classic flows. Moreover, the host can have the possibility to recover the password if forgotten. Once he is authenticated, he can access to all the application functionalities. \
+Another authentication flow available for the host is the STHRS account link. \
 Finally the host can logout, but he will not be able to access the main page (he must log in again).
 
 ### Devices management
-![devices excalidraw](https://user-images.githubusercontent.com/34419844/186184143-8b7c8ec5-27c2-4337-b7e0-7725c6231403.png)
+![devices excalidraw](https://user-images.githubusercontent.com/34419844/186596839-ee8aa429-bd9a-4ac6-adfa-48f13ba0b118.png)
 
 The host can access to a list of devices(/houses) linked with his account. From there, he can:
 * add a new device, with the related flow;
@@ -62,7 +62,7 @@ The host can access to a list of devices(/houses) linked with his account. From 
 ![keydetected excalidraw](https://user-images.githubusercontent.com/34419844/186186952-c1c3c547-2ffa-44e8-bc81-0ef10e96cf83.png)
 ![archivedkey excalidraw](https://user-images.githubusercontent.com/34419844/186187014-2e9d0154-3a62-4456-b952-804aa4d66301.png)
 
-The host can manage the key he created. Once he entered in the application he can see a list of keys. He can also creates a new key and start a "creation flow", which consists in: first of all he must select a device, if it is not available or the connection can not be established the host can open the device status or retry; else the device is reachable and the key can be finally created. Then the host can set the duration, enter the email of the guests and finally he can share the key to the guests.
+The host can manage the keys or create a new one. Once he entered in the application, he can see a list of keys. He can also create a new key and start a "creation flow", which consists in: first of all he must select a device, if it is not available or the connection can not be established, the host can open the device status or retry; else the device is reachable and the key can be finally created. Then the host can set the duration, enter the email of the guests and finally he can share the key to the guests.
 In the list the host can select a key and perform actions. He can remove the key (revoke the permission to the guests); he can edit the key (modifying initial and expiring date); and finally he can open the details of the key.
 When a key expires, the host get notified and the key removed (not from the list, but the guests permissions will be revoked).
 If the host has linked the STHRS account, he will be notified if there is an upcoming reservation. From the notification, or in the key list he can start the create key flow, but the validity and expiring date will be already selected based on the STHRS reservation.
@@ -82,8 +82,8 @@ Once the host select a service he can also see the house list and select, for ea
 
 ## Flow diagrams
 ### Create key/guest usage
-![openflow excalidraw](https://user-images.githubusercontent.com/34419844/186365315-4cb86098-4a5c-47c3-b275-cec2b5b41516.png)
+![createflow excalidraw](https://user-images.githubusercontent.com/34419844/186599221-d5f85baf-722d-4d8b-8986-2a137e589e9b.png)
 
 ### Add device
-![deviceflow excalidraw](https://user-images.githubusercontent.com/34419844/186462437-64ad1e7c-a76a-45d6-977f-03451c57217e.png)
+![deviceflow excalidraw](https://user-images.githubusercontent.com/34419844/186599051-6077c0e5-8e90-460e-b0a9-b0c5c908fd95.png)
 
