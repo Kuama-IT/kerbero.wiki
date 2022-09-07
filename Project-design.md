@@ -33,7 +33,7 @@ The tests are divided in types (unit tests, integration...).
 It contains the entities, enums, exceptions, interfaces and types. 
 
 ### Application
-It contains the interfaces for the external services and the WebApi. There are the interface API client for the smartlock provider (for example), the interface for DB, authentication, authorization ecc... .
+It contains the interfaces for the external services and the WebApi. There are the interface API clients for the smartlock provider (for example), the interface for DB, authentication, authorization ecc... .
 
 ### Infrastructure
 Implements all the logic specified in the application. Like all the plugin for each of the API smartlock provider. Manage the DB ecc... .
