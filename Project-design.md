@@ -39,6 +39,7 @@ It contains the interfaces for the external services and the WebApi. There are t
 Implements all the logic specified in the application. Like all the plugin for each of the API smartlock provider. Manage the DB ecc... .
 
 ### WebApi
+The web api is a classic dotnet template, with a swagger controller and the authentication logic ecc... .
 
 ### Unit tests
 The framework which will be used is xUnit.
