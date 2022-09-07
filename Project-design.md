@@ -20,9 +20,11 @@ kerbero/
 The dotnet module contains the web application. Inside the solution there are two folders `src/` and `tests/`, which are pretty exploitative. \
 The source code is organized following the Clean Architecture principles:
 - Domain is the Core of the application which contains all the business and behavior models. All of them are not dependent by anything.
-- Infrastructure layer deals with all the external services, like the Database and the API. Here it is logically inserted all the logic for interface with the external clients.
-- Application layer contains all the business logic of the application, the services ecc...
+- Application layer contains all the business logic of the application, the services ecc... . This layer defines interfaces that are implemented by outside layers. For example, if the application need to access a notification service, a new interface would be added to application and an implementation would be created within infrastructure
+- Infrastructure layer deals with all the external services, like the Database or the API. Here it is logically inserted all the logic for interface with the external clients.
 - WebApi is a placeholder name for the client interface to use. 
+
+That list has a dependency order. 
 
 The tests are divided in types (unit tests, integration...).
 The framework used is xUnit.
