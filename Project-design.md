@@ -56,5 +56,8 @@ Git allows the users to have different version of the code in different branches
 - master branch: it is unique and it contains the most stable and valid code;
 - features branches: they are useful to develop new features and test their integration with the master branch;
 - crafting branches: they are disposable branches, which will contains never released code or code used to develops little PoC to test feasibility of some features or function.
+There are several other rules about the branching process.
+- Before the merge of a feature branch inside the master branch, the first one must be rebase and merge onto the second one, to avoid every possible conflict.
+- Before the merge and after the previous step, it must be performed a Pull Request, described in the next section.
 ### Pull Request
-An important component for the code management is the pull requests. This tool allows to protect the master branch of the VCS from bad code and errors. Every time a development branch is ready to be merged inside the master  
+An important component for the code management is the pull requests. This tool allows to protect the master branch from bad code and errors. Every time a feature branch is ready to be merged inside the master GitHub will perform a build and launch every test contained inside the project. If the code passes the automatic build and tests, it is ready to be reviewed from other component of the team. The review can produce change requests, which must be satisfied immediately, committing the proposal code changes, if there is any, or fixing and reviewing again asynchronously. After the review process the branch can be merged into the master.
