@@ -45,3 +45,16 @@ The web api is a classic dotnet template, with a swagger controller and the auth
 The framework which will be used is xUnit.
 
 ### Integration tests
+
+# Build, version control and release
+The build is divided depending to the component. Locally the build can be executed with the normal commands: \
+- `dotnet restore`
+- `dotnet build`
+The VSC used is Git and GitHub for code sharing and many other stuffs. Documentation, tracking issues and release managing are delegated to GitHub. 
+## Branching
+Git allows the users to have different version of the code in different branches. This is particularly useful to have, because we can apply different rules to the code flow. This project follows that division of the branches:
+- master branch: it is unique and it contains the most stable and valid code;
+- features branches: they are useful to develop new features and test their integration with the master branch;
+- crafting branches: they are disposable branches, which will contains never released code or code used to develops little PoC to test feasibility of some features or function.
+### Pull Request
+An important component for the code management is the pull requests. This tool allows to protect the master branch of the VCS from bad code and errors. Every time a development branch is ready to be merged inside the master  
