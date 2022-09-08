@@ -3,7 +3,7 @@ This project follows the [Clean Architecture principles](https://docs.microsoft.
 This is the folder structure.
 ```
 kerbero/
-├── Kerbero.NET/
+├── Kerbero/
 │   ├── src/
 │   │   ├── Application.csproj/
 │   │   ├── Domain.csproj/
