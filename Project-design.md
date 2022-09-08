@@ -57,6 +57,7 @@ Git allows the users to have different version of the code in different branches
 - features branches: they are useful to develop new features and test their integration with the master branch;
 - fix branches: they should be used as branch to support the features branches, they can never be merged into the master.
 - crafting branches: they are disposable branches, which will contains never released code or code used to develops little PoC to test feasibility of some features or function.
+
 The name of the branch should be prefixed with their type (ex. `feature-authentication`).
 There are several other rules about the branching process.
 - Before the merge of a feature branch inside the master branch, the first one must be rebase and merge onto the second one, to avoid every possible conflict.
