@@ -1,4 +1,8 @@
 Welcome to Kerbero Wiki!
 
-Kerbero is a guests management platform - Airbnb, Booking ecc... . The platform will manage virtual keys for smart remote door locks. It will be integrated with AirBnB and Booking services. The key will be time-controlled.
-
+kerbero is a web application, that allows to interface with multiple smart-lock devices
+in a single place. AirBnb hosts and multi-property owners can manage virtual keys for their tenants
+from a web-page. They can link multiple smart-lock providers accounts to their kerbero one,
+generate temporary or permanent keys and manage existing keys. Moreover, they can link their
+AirBnb, Booking account, in order to retrieve reservation and allow the system to automatically
+generate keys for their guests.
