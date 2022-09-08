@@ -55,7 +55,9 @@ The VSC used is Git and GitHub for code sharing and many other stuffs. Documenta
 Git allows the users to have different version of the code in different branches. This is particularly useful to have, because we can apply different rules to the code flow. This project follows that division of the branches:
 - master branch: it is unique and it contains the most stable and valid code;
 - features branches: they are useful to develop new features and test their integration with the master branch;
+- fix branches: they should be used as branch to support the features branches, they can never be merged into the master.
 - crafting branches: they are disposable branches, which will contains never released code or code used to develops little PoC to test feasibility of some features or function.
+
 There are several other rules about the branching process.
 - Before the merge of a feature branch inside the master branch, the first one must be rebase and merge onto the second one, to avoid every possible conflict.
 - Before the merge and after the previous step, it must be performed a Pull Request, described in the next section.
