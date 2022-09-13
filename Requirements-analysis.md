@@ -90,3 +90,5 @@ Once the host select a service he can also see the house list and select, for ea
 ## Entities diagram
 ![entity excalidraw](https://user-images.githubusercontent.com/34419844/187175558-c0be808c-56df-4eb6-949d-a1ad3c08373d.png)
 
+## Sequence diagram
+![nukiauthenticationsequence](https://user-images.githubusercontent.com/34419844/189855632-32c58808-4ac5-4c1e-be9a-5573171bddb0.png)
