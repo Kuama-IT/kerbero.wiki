@@ -48,8 +48,8 @@ The framework which will be used is xUnit. The projects structure follows the sa
 
 ### Integration tests
 
-# Build, version control and release
-Locally the build can be executed with the normal commands: \
+# Build and version control
+Locally the build can be executed with the normal commands: 
 - `dotnet restore`
 - `dotnet build`
 The VSC used is Git and GitHub for code sharing and many other stuffs. Documentation, tracking issues and release managing are delegated to GitHub. 
