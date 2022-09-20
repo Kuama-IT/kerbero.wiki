@@ -71,15 +71,40 @@ The commit formatting follows the rules described in this site [https://www.conv
 
 ## Clean Architecture
 ![Clean Architecture](https://user-images.githubusercontent.com/34419844/191061486-3856e526-10ff-4992-9674-8a598de22dc4.png)
+
 As said before, the architecture chosen for this project is the Clean Architecture. .NET provides dependency injection to correctly manage the rules designed for this project. \
 Following a list of terms in order to clarify the terminology used for the class name inside the project. 
-### Entities
 
-### Interactor
+### Common level topology
+#### Entities
+They are a set of classes which represents persistent object. They have no methods and only public properties.
 
-### Repository
+#### Interactor
+They are pure business logic. Either called use cases, they implement the requirements of the application. They can use only classes define in common domain, all the service needed are defined as interfaces and injected later.
 
 #### External Repository
+They represent a set of methods useful to manipulate a single remote resource. They can be, for example, a specific property for a remote API. In our case, an example can be a the authentication in the Nuki APIs. 
 
 #### Persistent Repository
+The same of the external repository, but instantiate for local and persistent resources. They are commonly used to apply actions on the entities, as such to operate on persistent sources.
 
+#### Models
+This name is used to mark the folder containing all the DTOs (Data Transfer Objects). They are all the objects that can be used for passing information from a level to another. A common flow an information can follow is: RemoteRequestDto -> RemoteResponseDto -> Entity -> PresentationDto. Every DTO that maps a common resource must have a mapper from one to another and it must be used by the interactor in the correct order. 
+
+#### Exceptions
+.NET commonly uses the exception to manage the application errors. In order to achieve a correct exceptions handling, the application uses custom exceptions to catch the exact error it can be resolved. All the exception throw by the application (at all the levels) are grouped inside the common level.
+
+### Infrastructure level topology
+Here are implemented all the repositories the application need.
+#### External and Persistent
+In this folders we can found the implementation of the repositories defined as interfaces in the common level. 
+#### Options
+All the options the repositories needs to inject in order to work.
+
+### WebApi Level topology
+#### Controllers
+They are the endpoint of the entire system, so each of them must be connected to a specific interactor calling its method and handling its exceptions. 
+#### Programs
+It is the executable of the project. From there every service must be configured and injected as it is needed.
+With the aim of keep this process as modular as possible each of the layer has its `ConfigureServices.cs`, called at last by the WebApi's `Program.cs`.
+ 
