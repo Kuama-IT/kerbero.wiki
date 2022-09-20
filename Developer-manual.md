@@ -1,0 +1,2 @@
+kerbero is a .NET6 solution, which can be build with dotnet build.
+You can run or watch the web API launching dotnet run --project src/Kerbero.WebApi or dotnet watch --project src/Kerbero.WebApi. To install the project dependencies manually must be called `dotnet restore`.
