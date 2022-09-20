@@ -70,7 +70,7 @@ An important component for the code management is the pull request. This tool al
 The commit formatting follows the rules described in this site [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/). As such the commit code must be as relevant as possible to the commit title. The feature branch must contain a single commit with the `feat` label before the pull request on master. For that reason, there must be performed a commit squash before each merge into master.
 
 ## Clean Architecture
-![Clean Architecture](https://user-images.githubusercontent.com/34419844/191061486-3856e526-10ff-4992-9674-8a598de22dc4.png)
+![Clean Architecture](https://user-images.githubusercontent.com/34419844/191264766-f2428e64-9800-470e-be5d-64f422b55708.png)
 
 As said before, the architecture chosen for this project is the Clean Architecture. .NET provides dependency injection to correctly manage the rules designed for this project. \
 Following a list of terms in order to clarify the terminology used for the class name inside the project. 
