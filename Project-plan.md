@@ -10,7 +10,7 @@ This is the folder structure.
 As said before, the architecture chosen for this project is the Clean Architecture. .NET provides dependency injection to correctly manage the rules designed for this project. \
 Following a list of terms in order to clarify the terminology used for the class name inside the project.
 
-### Common level topology
+### Domain level topology
 
 #### Entities
 
@@ -18,7 +18,7 @@ They are a set of classes which represents persistent object. They have no metho
 
 #### Interactor
 
-They are pure business logic. Either called use cases, they implement the requirements of the application. They can use only classes define in common domain, all the service needed are defined as interfaces and injected later.
+They are pure business logic. Either called use cases, they implement the requirements of the application. They can use only classes define in domain, all the service needed are defined as interfaces and injected later.
 
 #### External Repository
 
@@ -30,7 +30,7 @@ The same of the external repository, but instantiate for local and persistent re
 
 #### Models
 
-This name is used to mark the folder containing all the DTOs (Data Transfer Objects). They are all the objects that can be used for passing information from a level to another. A common flow an information can follow is: RemoteRequestDto -> RemoteResponseDto -> Entity -> PresentationDto. Every DTO that maps a common resource must have a mapper from one to another and it must be used by the interactor in the correct order.
+This name is used to mark the folder containing all the DTOs (Data Transfer Objects). They are all the objects that can be used for passing information from a level to another. The folder is divided by Request/Response. It is called Request if the information exits the layer, Response otherwise. The naming of this classes is <Action + ModuleName><ServiceToWhichDataAreSentReceived><Request/Response>. A simple example can be: CreateNukiSmartLockExternalRequest. For simplicity the service name is abbreviated (ExternalRepository -> External).
 
 #### Exceptions
 
@@ -76,15 +76,29 @@ All the DTOs and the objects passing through the layers are wrapped in a Result 
 ```tree
 kerbero/
 ├── src/
-│   ├── Common.csproj/
-│   │   ├── Entities/
-│   │   ├── Exceptions/
-│   │   ├── Interactors/
-│   │   └── Interfaces/
+│   ├── Domain.csproj/
+│   │   ├── <Module>/
+│   │   │   ├── Errors/
+│   │   │   ├── Interactors/
+│   │   │   ├── Interfaces/
+│   │   │   ├── Mappers/
+│   │   │   ├── Repositories/
+│   │   │   ├── Models/
+│   │   │   └── .../
 │   ├── Infrastructure.csproj/
-│   │   ├── Clients/
-│   │   └── Options/
+│   │   ├── <Module>/
+│   │   │   ├── Context/
+│   │   │   ├── Extensions/
+│   │   │   ├── Interfaces/
+│   │   │   ├── Migrations/
+│   │   │   ├── Options/
+│   │   │   ├── Configurations/
+│   │   │   ├── Repositories/
+│   │   │   └── .../
 │   └── WebApi.csproj/
+│       ├── Repositories/
+│       ├── Exceptions/
+│       ├── Utils/
 │       └── Controllers/
 └── tests/
 │   ├── Common.Tests.csproj/
@@ -97,7 +111,7 @@ kerbero/
 The dotnet module contains the web application. Inside the solution there are two folders `src/` and `tests/`, which are pretty exploitative. \
 The source code is organized following the Clean Architecture principles:
 
-- Common contains Domain and Application layer. Domain is the Core of the application which contains all the business and behavior models. All of them are dependent by anything. Application contains all the business logic of the application, the services ecc... . This layer defines interfaces that are implemented by outside layers. For example, if the application need to access a notification service, a new interface would be added to application and an implementation will be created inside the infrastructure.
+- Domain contains both Domain and Application layer. Domain is the Core of the application which contains all the business and behavior models. All of them are dependent by anything. Application contains all the business logic of the application, the services ecc... . This layer defines interfaces that are implemented by outside layers. For example, if the application need to access a notification service, a new interface would be added to application and an implementation will be created inside the infrastructure.
 - Infrastructure layer deals with all the external services, like the Database or the API. Here it is logically inserted all the logic for interface with the external clients.
 - WebApi is the type of presentation selected for this particular project. It contains the endpoints and their logic.
 
