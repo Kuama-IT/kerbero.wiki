@@ -120,7 +120,7 @@ The layer are divided in distinct dotnet project and contains all the sub-module
 
 The tests are divided in types (unit tests, integration...).
 
-### Common
+### Domain
 
 It contains the entities, enums, exceptions, interfaces and types.
 Moreover the application business logic, as such the interfaces for the external services and the WebApi and so on. There are the API client interfaces for the SmartLock provider (for example), the interface for DB, authentication, authorization ecc... .
