@@ -88,7 +88,7 @@ Once the host select a service he can also see the house list and select, for ea
 ![deviceflow excalidraw](https://user-images.githubusercontent.com/34419844/186599051-6077c0e5-8e90-460e-b0a9-b0c5c908fd95.png)
 
 ## Entities diagram
-![entities excalidraw](https://user-images.githubusercontent.com/34419844/203499779-1266857b-26b9-4a18-b512-ca14a8ab5a16.png)
+![entities excalidraw](https://user-images.githubusercontent.com/34419844/203728109-c8616fad-68d9-45b2-a430-9d0e1c553dec.png)
 
 ## Sequence diagram
 ![nukiauthenticationsequence](https://user-images.githubusercontent.com/34419844/189855632-32c58808-4ac5-4c1e-be9a-5573171bddb0.png)
