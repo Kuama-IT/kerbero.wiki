@@ -92,3 +92,5 @@ Once the host select a service he can also see the house list and select, for ea
 
 ## Sequence diagram
 ![nukiauthenticationsequence](https://user-images.githubusercontent.com/34419844/189855632-32c58808-4ac5-4c1e-be9a-5573171bddb0.png)
+
+![opensmartlock excalidraw](https://user-images.githubusercontent.com/34419844/203735944-59407c74-49da-4f35-a00c-d8532c6b9f93.png)
